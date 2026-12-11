@@ -180,8 +180,7 @@ export const Jogadores: Jogador[] = [
     name: "Jhonata Robert",
     position: "atacante",
     image: JhonataRobert,
-},
-, {
+}, {
     name: "Mayk",
     position: "lateral esquerdo",
     image: Mayk,
